@@ -15,8 +15,9 @@
 
 [스프린트 기록](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%EB%A1%9D)
 - <details>  
-  <summary>스프린트 1 회의록</summary>
+  <summary>[스프린트 1 회의록](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1-%ED%9A%8C%EC%9D%98%EB%A1%9D)</summary>
   <div markdown="1">
+
   - [2023-01-19](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/2023-01-19-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   </div>
   </details>
