@@ -1,0 +1,2 @@
+- Home
+- [팀 회고](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%ED%8C%80-%ED%9A%8C%EA%B3%A0)
