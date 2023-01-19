@@ -1,0 +1,1 @@
+* https://dallog.github.io/git-branch-strategy/
