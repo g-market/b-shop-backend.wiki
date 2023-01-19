@@ -9,3 +9,4 @@
 - [Git 브랜치 전략](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 - [백엔드 코드 컨벤션](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+  - [객체 및 메서드생성 규칙](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B0%9D%EC%B2%B4-%EB%B0%8F-%EB%A9%94%EC%84%9C%EB%93%9C%EC%83%9D%EC%84%B1-%EA%B7%9C%EC%B9%99) 
