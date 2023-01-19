@@ -2,10 +2,6 @@
 
 ---
 
-[스프린트 기록](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%EB%A1%9D)
-
----
-
 [팀 컨벤션](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [Issue 작성 가이드](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [Merge Request 작성 가이드](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/Merge-Request-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
@@ -14,3 +10,7 @@
 - [백엔드 코드 컨벤션](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [객체 및 메서드생성 규칙](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B0%9D%EC%B2%B4-%EB%B0%8F-%EB%A9%94%EC%84%9C%EB%93%9C%EC%83%9D%EC%84%B1-%EA%B7%9C%EC%B9%99) 
   - [REST docs 코드 스타일](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/REST-docs-%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC)
+
+---
+
+[스프린트 기록](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%EB%A1%9D)
