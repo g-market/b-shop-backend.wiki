@@ -19,6 +19,7 @@
   <div markdown="1">
 
   - [23/01/19](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/2023-01-19-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [23/01/20](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/23/01/20)
   </div>
   </details>
 
