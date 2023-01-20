@@ -3,7 +3,7 @@
 - `C:\Users\User\.ssh`
 
 2. 클라이언트 pc `ssh-agent`에 키 등록
-
+- PowerShell `관리자 권한`으로 실행
 ```shell
 # By default the ssh-agent service is disabled. Allow it to be manually started for the next step to work.
 # Make sure you're running as an Administrator.
