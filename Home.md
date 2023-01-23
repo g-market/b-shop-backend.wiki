@@ -1,4 +1,4 @@
-1. 소개
+# 1. 소개
 
 > 가비아 굿즈 샵
 
@@ -6,8 +6,11 @@
 
 ---
 
-2. 기능
+# 2. 설계 문서
 
-- 기능 1
-- 기능 2
-- 기능 3
+- [요구사항 명세서](https://docs.google.com/spreadsheets/d/1D3msOqFlDn56cpEK7gpjG3vZ0YlrxhClL3Rwe2XgfOg/edit#gid=0)
+- [Process flowchart]()
+- [ERD]()
+- [API documentation]()
+
+# 3. TODO
