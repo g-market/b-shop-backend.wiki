@@ -28,3 +28,11 @@ sequenceDiagram
     Resource Server --> Client(Application): 요청 자원 전달
     Client(Application) --> User(Resource Owner): 완료
 ```
+
+```mermaid
+sequenceDiagram
+    actor User
+    User ->> Server: 장바구니 추가 요청
+    Server ->> Redis/MongoDB: 사용자 ID, 아이템 ID 해당 장바구니 추가
+    Server ->> User: 회원의 장바구니 목록 화면에 필요한 데이터 전송
+```
