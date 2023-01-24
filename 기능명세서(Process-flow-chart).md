@@ -15,6 +15,19 @@
 - 기능 설명 : 상품 수량을 증가, 감소시키는 기능
 - 비고 : 품절 처리, 입고 처리
 - Chart
+```mermaid
+  sequenceDiagram
+    autonumber
+    client ->> server: 재고 수량 증가/감소 요청
+    server -->> db : 상품 조회
+    alt 상품이 존재 하는 경우
+    server -->> db : 아이탬 개수 업데이트
+    server -->> client : 200 성공 반환
+    else 아이탬이 없는 경우
+    server -->> client : 400 ERROR 실패 반환
+    end
+```
+
 
 ## 상품 재고 업데이트
 - ID : G_SHOP05_STOCK01
