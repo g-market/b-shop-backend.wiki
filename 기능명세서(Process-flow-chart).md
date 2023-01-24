@@ -56,19 +56,19 @@
     db -->> server : 수정 성공 반환
     server -->> client: 성공 반환
     else 관리자가 아닌 경우  
-    server -->> client: code:ERROR 및 message 함께 실패 반환
+    server -->> client: 401 ERROR 실패 반환
     else 상품이 존재하지 않는 경우 
-    server -->> client: code:ERROR 및 message 함께 실패 반환
+    server -->> client: 400 ERROR 실패 반환
     else 이미지가 업로드 되지 않는 경우  
-    server -->> client: code:ERROR 및 message 함께 실패 반환
+    server -->> client: 500 ERROR 실패 반환
     end
 ```
 
 ## 장바구니 제거
 
-- ID : G_SHOP02_GOODS04
-- 기능 설명 : 상품의 변경 가능한 정보를 수정하는 기능
-- 비고 : 상품이름, 카테고리, 가격, 상세설명, 옵션, 판매여부
+- ID : G_SHOP07_BASKET02
+- 기능 설명 : 장바구니에서 선택한 상품을 제거하는 기능
+- 비고 : 복수 선택 가능
 
 ```mermaid
   sequenceDiagram
@@ -79,7 +79,7 @@
     db -->> server : 삭제 성공 반환
     server -->> client: 성공 반환
     else 장바구니에 상품이 존재하지 않는 경우 
-    server -->> client: code:ERROR 및 message 함께 실패 반환
+    server -->> client: 200 ERROR 실패 반환
     end
 ```
 
