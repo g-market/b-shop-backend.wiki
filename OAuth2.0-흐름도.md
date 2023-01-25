@@ -25,8 +25,8 @@ sequenceDiagram
     Note right of Authorization Server: 요청에 포함되는 파라미터(client_id, client_secret, <br/> redirect_url, grant_type=authorization_code, code)
     Authorization Server ->> Client(Application): Access Token 전달
     Client(Application) ->> Resource Server: 보호된 자원 요청 (access Token을 사용하여)
-    Resource Server --> Client(Application): 요청 자원 전달
-    Client(Application) --> User(Resource Owner): 완료
+    Resource Server ->> Client(Application): 요청 자원 전달
+    Client(Application) ->> User(Resource Owner): 완료
 ```
 
 ```mermaid
