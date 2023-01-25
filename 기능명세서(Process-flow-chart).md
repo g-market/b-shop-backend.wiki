@@ -76,7 +76,7 @@
     db -->> server : 삭제 성공 반환
     server -->> client: 성공 반환
     else 장바구니에 상품이 존재하지 않는 경우 
-    server -->> client: 200 ERROR 실패 반환
+    server -->> client: 400 ERROR 실패 반환
     end
 ```
 
