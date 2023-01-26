@@ -12,7 +12,7 @@
   - [REST docs 코드 스타일](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/REST-docs-%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC)
 
 ---
-- [Gitlab CI/CD runner 세팅]()
+- [Gitlab CI/CD runner 세팅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/CI/CD-runner-%EC%84%B8%ED%8C%85%ED%95%98%EB%8A%94-%EB%B2%95)
 - [ssh key로 서버 접속](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/ssh-key%EB%A1%9C-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D)
 
 ---
