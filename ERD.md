@@ -3,6 +3,14 @@
 **[drawio](https://drive.google.com/file/d/1xZQRvd0JbGGPREfDk5c1dEKW9Zsbvw7r/view?usp=sharing)**
 ![gabia_bshop_erd.drawio](/uploads/635a6764b9fe0419dce2197800a9d28f/gabia_bshop_erd.drawio.png)
 
+**논의했던 것들**
+1. 인증정보와 회원정보의 분리 여부
+2. 회원의 `ROLE`를 어떻게 나눌 것인지
+3. 주문내역에 `총가격(totalPrice)` 포함 여부
+4. `option`의 레벨을 어떻게 표현하고 구현할 것인지
+5. `이미지`, `description`에 들어가는 이미지를 어떻게 저장하고 불러올 것인지
+6. `item`의 예약기능을 어떻게 구현할 것인지
+
 ***
 # Version 0.1
 
