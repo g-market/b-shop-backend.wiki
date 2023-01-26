@@ -55,7 +55,7 @@
     else 상품이 존재하지 않는 경우 
     server -->> client: 400 ERROR 실패 반환
     else 이미지가 업로드 되지 않는 경우  
-    server -->> client: 500 ERROR 실패 반환
+    server -->> client: 400 ERROR 실패 반환
     end
 ```
 
