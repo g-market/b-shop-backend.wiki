@@ -3,7 +3,7 @@
 **[drawio](https://drive.google.com/file/d/1xZQRvd0JbGGPREfDk5c1dEKW9Zsbvw7r/view?usp=sharing)**
 ![gabia_bshop_erd.drawio](/uploads/635a6764b9fe0419dce2197800a9d28f/gabia_bshop_erd.drawio.png)
 
-**논의했던 것들**
+**🔮논의했던 것들**
 1. 인증정보와 회원정보의 분리 여부
 2. 회원의 `ROLE`를 어떻게 나눌 것인지
 3. 주문내역에 `총가격(totalPrice)` 포함 여부
