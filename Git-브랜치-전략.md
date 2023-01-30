@@ -11,7 +11,20 @@
 
 ## Branching
 최신 `develop` 브랜치를 기준으로 브랜칭
+- `feature/{기능}`  ex : feature/EDA
+- `hotfix/{#issue}` ex : hotfix/#123
 
+**머지된 브랜치(끝난 브랜치)는 제거**    
+**소문자 유지!**
 
+## Merge Request
+- `Squash Merge`를 기본으로 함
+- `develop` 브랜치에 merge
+- `Merge Request`시 `reviewer`를 지정해 리뷰 이후 merge
 
-**참고** [https://dallog.github.io/git-branch-strategy/](https://dallog.github.io/git-branch-strategy/)
+----
+**참고**   
+[https://dallog.github.io/git-branch-strategy/](https://dallog.github.io/git-branch-strategy/)  
+[https://tecoble.techcourse.co.kr/post/2021-07-15-git-branch/](https://tecoble.techcourse.co.kr/post/2021-07-15-git-branch/)  
+[https://jason-api.tistory.com/89](https://jason-api.tistory.com/89)  
+[https://cjh5414.github.io/get-git-remote-branch/](https://cjh5414.github.io/get-git-remote-branch/)
