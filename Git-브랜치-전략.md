@@ -11,7 +11,7 @@
 
 ## Branching
 최신 `develop` 브랜치를 기준으로 브랜칭
-- `feature/{기능}`  ex : feature/EDA
+- `feature/{기능}`  ex : feature/기능명칭
 - `hotfix/{#issue}` ex : hotfix/#123
 
 **머지된 브랜치(끝난 브랜치)는 제거**    
