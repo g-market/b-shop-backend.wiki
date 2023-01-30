@@ -38,3 +38,4 @@
 ---
 [공유자료](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)
 - [Redis 개념](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-%EA%B0%9C%EB%85%90)
+- [Redis 어디에 사용해야할까..?](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%BA%90%EC%8B%9C-(Cache))
