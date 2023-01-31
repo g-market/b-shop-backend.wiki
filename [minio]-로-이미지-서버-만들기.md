@@ -10,3 +10,9 @@
 3. `url` 경로로 이미지 데이터를 참조 가능
 4. AWS S3와 동일한 인터페이스를 제공하여 오브젝트를 상호 이관할 수 있음
 5. 간단하게 Distributed 모드(Cluster구성)로 변경하여 HA 시스템 구축이 가능하다 [참고](https://oingdaddy.tistory.com/241)
+
+# Options
+
+1. 직접 이미지 서버 구축
+2. 로컬 파일로 이미지 서빙
+3. 외부 CDN...
