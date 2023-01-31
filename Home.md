@@ -27,8 +27,11 @@
 - [화면 설계](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%ED%99%94%EB%A9%B4-Wireframe)
 
 # 4. TODO  
+
+## 01.31(화)
 - minio를 사용하는 이유에 대해 좀 더 생각해보기
 - 장바구니 기능 `redis`를 사용해야 하는 이유에 대해 생각해보기
 - 코드 컨벤션 기술 선정(`Done`)
     - `spotless`
 - 코드 커버리지를 적용할지 의논
+- 프로젝트 일정 업데이트
