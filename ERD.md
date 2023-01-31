@@ -1,3 +1,7 @@
+# Version 0.3
+![image](/uploads/3292e0dd9ff9f53e9e451b3ba3b87c7b/image.png)  
+
+
 # Version 0.2
 
 **[drawio](https://drive.google.com/file/d/1xZQRvd0JbGGPREfDk5c1dEKW9Zsbvw7r/view?usp=sharing)**
