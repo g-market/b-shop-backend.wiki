@@ -2,7 +2,8 @@
 
 ![image](https://raw.githubusercontent.com/minio/minio/master/.github/logo.svg?sanitize=true)
 
-> 
+> MinIO 는 AWS 의 S3 SDK 와 호환되는 오픈소스 오브젝트 스토리지 서버  
+> 프로젝트에서 이미지 서버로 활용하고자 함
 
 1. 이미지 업로드, 다운로드(조회)의 편리함
 2. RDB에 binary로 이미지를 저장하는 방식의 단점을 보완할 수 있다.
