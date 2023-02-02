@@ -1,9 +1,9 @@
-[💡Home](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/home)
+[💡 **Home**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/home)
 - [개발 환경](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD)
 - [역할 분담](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
----
 
-[🍔 팀 컨벤션](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
+---
+[🍔 **팀 컨벤션**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🍟 Issue 작성 가이드](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [🍕 Merge Request 작성 가이드](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/Merge-Request-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [🌭 Git 브랜치 전략](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
@@ -11,14 +11,16 @@
 - [🥪 백엔드 코드 컨벤션](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [객체 및 메서드생성 규칙](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B0%9D%EC%B2%B4-%EB%B0%8F-%EB%A9%94%EC%84%9C%EB%93%9C%EC%83%9D%EC%84%B1-%EA%B7%9C%EC%B9%99) 
   - [REST docs 코드 스타일](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/REST-docs-%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC)
-- [CI/CD]()
----
 - [Ground Rule](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Ground-Rule)
-- [Gitlab CI/CD runner 세팅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/CI/CD-runner-%EC%84%B8%ED%8C%85%ED%95%98%EB%8A%94-%EB%B2%95)
-- [ssh key로 서버 접속](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/ssh-key%EB%A1%9C-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D)
+- [CI/CD]()
 
 ---
-[스프린트 기록](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%EB%A1%9D)
+[🔧 **Setting**]()
+- [Gitlab CI/CD runner 세팅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/CI/CD-runner-%EC%84%B8%ED%8C%85%ED%95%98%EB%8A%94-%EB%B2%95)
+- [ssh key로 서버 접속](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/ssh-key%EB%A1%9C-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D)
+---
+
+[✍ **스프린트 기록**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%EB%A1%9D)
 - <details>  
   <summary>[스프린트 1](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1-%ED%9A%8C%EC%9D%98%EB%A1%9D)</summary>
   <div markdown="1">
@@ -39,12 +41,10 @@
 
 ---
 
-**[공유자료](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)**
-- [Redis 개념](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-%EA%B0%9C%EB%85%90)
-- [Redis 사용 예시](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-%EC%82%AC%EC%9A%A9-%EC%98%88%EC%8B%9C)
-- [Redis Command 접속 및 사용](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-Command-%EC%A0%91%EC%86%8D-%EB%B0%8F-%EC%82%AC%EC%9A%A9)
-- [Minio 개념과 이미지 서버로 사용하는 이유](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%5Bminio%5D-%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%84%9C%EB%B2%84-%EB%A7%8C%EB%93%A4%EA%B8%B0)
-
-- [Request Response 정리](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%98%88%EC%8B%9C)
-
-- [varchar와 text 타입](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/VARCHAR%EA%B3%BC-TEXT%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90%EA%B3%BC-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C-%EC%98%A4%ED%94%84)
+[🔉 **공유자료**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)
+  - [Redis 개념](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-%EA%B0%9C%EB%85%90)
+  - [Redis 사용 예시](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-%EC%82%AC%EC%9A%A9-%EC%98%88%EC%8B%9C)
+  - [Redis Command 접속 및 사용](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-Command-%EC%A0%91%EC%86%8D-%EB%B0%8F-%EC%82%AC%EC%9A%A9)
+  - [Minio 개념과 이미지 서버로 사용하는 이유](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%5Bminio%5D-%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%84%9C%EB%B2%84-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+  - [Request Response 정리](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%98%88%EC%8B%9C)
+  - [varchar와 text 타입](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/VARCHAR%EA%B3%BC-TEXT%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90%EA%B3%BC-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C-%EC%98%A4%ED%94%84)
