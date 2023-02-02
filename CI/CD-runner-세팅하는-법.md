@@ -8,7 +8,7 @@ Gitlab에서 `CI/CD` 스크립트를 실행하기 위한 `runner` 를 세팅하�
 docker run --detach \
 --name gitlab-runner \
 --restart always \
---volume /srv/gitlab-runner/config:/etc/gitlab-runner: \
+--volume /srv/gitlab-runner/config:/etc/gitlab-runner \
 --volume /var/run/docker.sock:/var/run/docker.sock \
 gitlab/gitlab-runner:latest
 ```
