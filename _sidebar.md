@@ -1,4 +1,4 @@
-[Home](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/home)
+[ Home](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/home)
 - [개발 환경](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD)
 - [역할 분담](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
 ---
@@ -39,7 +39,7 @@
 
 ---
 
-**[공유자료](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)**
+[공유자료](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)
 - [Redis 개념](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-%EA%B0%9C%EB%85%90)
 - [Redis 사용 예시](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-%EC%82%AC%EC%9A%A9-%EC%98%88%EC%8B%9C)
 - [Redis Command 접속 및 사용](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-Command-%EC%A0%91%EC%86%8D-%EB%B0%8F-%EC%82%AC%EC%9A%A9)
