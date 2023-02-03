@@ -12,6 +12,7 @@
   - [객체 및 메서드생성 규칙](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B0%9D%EC%B2%B4-%EB%B0%8F-%EB%A9%94%EC%84%9C%EB%93%9C%EC%83%9D%EC%84%B1-%EA%B7%9C%EC%B9%99) 
   - [REST docs 코드 스타일](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/REST-docs-%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC)
 - [Ground Rule](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Ground-Rule)
+- [Request Response 정리](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%98%88%EC%8B%9C)
 - [CI/CD]()
 
 ---
@@ -46,5 +47,4 @@
   - [Redis 사용 예시](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-%EC%82%AC%EC%9A%A9-%EC%98%88%EC%8B%9C)
   - [Redis Command 접속 및 사용](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-Command-%EC%A0%91%EC%86%8D-%EB%B0%8F-%EC%82%AC%EC%9A%A9)
   - [Minio 개념과 이미지 서버로 사용하는 이유](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%5Bminio%5D-%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%84%9C%EB%B2%84-%EB%A7%8C%EB%93%A4%EA%B8%B0)
-  - [Request Response 정리](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%98%88%EC%8B%9C)
   - [varchar와 text 타입](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/VARCHAR%EA%B3%BC-TEXT%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90%EA%B3%BC-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C-%EC%98%A4%ED%94%84)
