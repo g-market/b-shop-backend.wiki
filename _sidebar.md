@@ -13,7 +13,7 @@
   - [REST docs 코드 스타일](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/REST-docs-%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC)
 - [Ground Rule](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Ground-Rule)
 - [Request Response 정리](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%98%88%EC%8B%9C)
-- [CI/CD]()
+- [CI/CD](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/gitlab-CI/gitlab-runner-with-testconatiner)
 
 ---
 [🔧 **Setting**]()
