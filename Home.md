@@ -54,6 +54,12 @@
 - minio를 사용하는 이유에 대해 좀 더 생각해보기
 - 장바구니 기능 `redis`를 사용해야 하는 이유에 대해 생각해보기  
 ~~- 코드 컨벤션 기술 선정(`Done`)~~
-    - `spotless`
-- 코드 커버리지를 적용할지 의논  
+    - `spotless` -> `checkstyle`
+- 코드 커버리지를 적용할지 의논
 ~~- 프로젝트 일정 업데이트~~
+
+## 02.07(수)
+- `CD` workflow 구현
+- 서버 인프라 구성
+- `Exception handling` 방법 고민
+- `layered architecture` 조사
