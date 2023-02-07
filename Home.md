@@ -6,7 +6,8 @@
 
 ---
 # 2. 프로젝트 일정
-[![2023-02-01.png](https://i.postimg.cc/KYcxftLp/2023-02-01.png)](https://postimg.cc/4Y0DN7Wp)
+
+[![2023-02-07.png](https://i.postimg.cc/zftFV1Wn/2023-02-07.png)](https://postimg.cc/d7Cyxp51)
 
 **프로젝트 완료 예상 : 2023-03-13**
 
@@ -16,10 +17,17 @@
 |프론트엔드 개발|2023-02-13|2023-03-03|
 |테스트 및 버그픽스|2023-03-06|2023-03-13|
 
-- <details>  
-  <summary>계획_v1</summary>
+- <details>
+  <summary>계획_previous</summary>
   <div markdown="1">
-[![2023-02-01.png](https://i.postimg.cc/7Yc2pYXN/2023-02-01.png)](https://postimg.cc/0bYjSvT6)
+
+- 2023-02-01
+![2023-02-01.png](https://i.postimg.cc/KYcxftLp/2023-02-01.png)
+
+  </div>
+
+  <div markdown="1">
+![2023-02-01.png](https://i.postimg.cc/7Yc2pYXN/2023-02-01.png)
 
 **프로젝트 완료 예상 : 2023-03-13**
 
