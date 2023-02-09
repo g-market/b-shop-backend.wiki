@@ -1,3 +1,6 @@
+# Version 0.6
+![erd0.6](/uploads/def28e61102a6e6db4d2801cd5b26560/erd0.6.png)
+
 # Version 0.5
 ![image](/uploads/8bcad8ef2cc2a424701243373d7061ae/image.png)
 
