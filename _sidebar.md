@@ -50,7 +50,7 @@
 - <details>  
   <summary>스프린트 4 [02-13 ~ 02-17]</summary>
   <div markdown="1">
-    - [23/02/13](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/23/02/13-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+    - [23/02/13](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/23/02/23-02-13-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   </div>
   </details>
 
