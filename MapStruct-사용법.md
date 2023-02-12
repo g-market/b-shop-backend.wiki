@@ -17,5 +17,10 @@ dependencies {
 주의할 점은 MapSturct가 Lombok보다 뒤에 Dependency 선언이 되어야 한다.
 MapStruct는 Lombok의 getter, setter, builder를 이용하여 생성되므로 Lombok보다 먼저 선언되는 경우 정상적으로 실행할 수 없다.
 
-2. 버전 선택 이유?
-3. 
+2. <1.4.2.Final> 버전 선택 이유
+- 안정성 높은 버전
+- Lombok 라이브러리 선언 순서에 따른 버그 fix
+- Collection Mapping의 strictness 완화
+- Builder 패턴 사용 클래스 개선
+
+## Mapstruct 사용법
