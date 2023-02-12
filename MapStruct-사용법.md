@@ -5,7 +5,7 @@
 - [리플랙션이란?](https://middleearth.tistory.com/72)
 
 ## MapStruct 적용
-**1. dependency 추가**
+  **1. dependency 추가**
 ```gradle
 dependencies {
     ...
@@ -37,8 +37,8 @@ public interface CarMapper {
     PersonDto personToPersonDto(Person person);
 }
 ```
-- Car에 있는 make, numberOfSeats 변수를 CarDto의 manufacturer, seatCount로 매핑해서 변환해준다.
-  
+- Car에 있는 make, numberOfSeats 변수를 CarDto의 manufacturer, seatCount로 매핑해서 변환해준다.  
+
 **2. custom Mapping(default method)**
 ```java
 @Mapper
@@ -53,7 +53,7 @@ public interface CarMapper {
     }
 }
 ```
-사용자가 직접 매핑 메소드를 작성할 수도 있다.
+- 사용자가 직접 매핑 메소드를 작성할 수도 있다.  
 
 **3. dto안의 객체 변수 Mapping**
 ```java
@@ -61,7 +61,7 @@ public interface CarMapper {
    @Mapping(source = "option.id", target = "optionId")
    OrderItemDto orderItemToOrdersDto(OrderItem orderItem);
 ````
-OrderItem의 Item객체의 id를 OrderItemDto의 itemId 변수에 매핑
+- OrderItem의 Item객체의 id를 OrderItemDto의 itemId 변수에 매핑
 
 **4. dto안의 dto Mapping**
 ```java
@@ -70,7 +70,7 @@ OrderItem의 Item객체의 id를 OrderItemDto의 itemId 변수에 매핑
    })
    OrderCreateResponseDto ordersCreateResponseDto(Orders orders);
 ```
-Orders의 orderItemDtoList를 OrderCreateResponseDto의 orderItem에 매핑
+- Orders의 orderItemDtoList를 OrderCreateResponseDto의 orderItem에 매핑
 
 **5. annotation "." 사용법**
 ```java
@@ -81,7 +81,7 @@ Orders의 orderItemDtoList를 OrderCreateResponseDto의 orderItem에 매핑
      Customer customerDtoToCustomer(CustomerDto customerDto);
  }
 ```
-customDto안의 record 객체의 모든 변수들을 Customer의 이름이 일치하는 변수들과 매핑해준다.
+- customDto안의 record 객체의 모든 변수들을 Customer의 이름이 일치하는 변수들과 매핑해준다.
 
 **6. 이미 생성된 객체에 매핑**
 ```java
@@ -96,7 +96,7 @@ public interface UserInfoMapper {
     void write(UserDto user, AddressDto address, @MappingTarget UserInfo userInfo);
 }
 ```
-새로운 인스턴스를 생성하는 것이 아니라 기존에 이미 생성되어 있는 객체에 매핑이 필요한 경우
+- 새로운 인스턴스를 생성하는 것이 아니라 기존에 이미 생성되어 있는 객체에 매핑이 필요한 경우
 @MappingTarget 어노테이션을 사용해서 매핑
 
 **7. 타입 변환**
@@ -111,8 +111,8 @@ public interface CarMapper {
     List<String> prices(List<Integer> prices);
 }
 ```
-@IterableMapping 어노테이션을 이용해 Integer pirce값을 String으로 변환  
-날짜 데이터를 문자열로 변환하는 @dateFormat 어노테이션도 존재.
+- @IterableMapping 어노테이션을 이용해 Integer pirce값을 String으로 변환  
+- 날짜 데이터를 문자열로 변환하는 @dateFormat 어노테이션도 존재.
 
 **8. null 정책, 특정 필드 매핑 무시**
 ```java
@@ -124,8 +124,8 @@ public interface CarMapper {
     )
     Car to(CarDto carDto);
 ```
-SET_TO_DEFAULT로 설정하면, 빈 Target Object를 반환해준다.
-ignore = true 옵션을 설정하면 해당 필드는 무시한다.
+- SET_TO_DEFAULT로 설정하면, 빈 Target Object를 반환해준다.
+- ignore = true 옵션을 설정하면 해당 필드는 무시한다.
 
 **9. 매핑 전처리, 후처리**
 ```java
@@ -188,7 +188,7 @@ public class CarMapperImpl extends CarMapper {
 }
 
 ```
-전처리 후처리를 위한 메소드는 private를 사용해서는 안된다. genarate된 코드에 전,후 처리 메소드가 들어가는 것이 아니라 추상 클래스에 있는 메소드를 그대로 사용하기 때문이다.
+- 전처리 후처리를 위한 메소드는 private를 사용해서는 안된다. genarate된 코드에 전,후 처리 메소드가 들어가는 것이 아니라 추상 클래스에 있는 메소드를 그대로 사용하기 때문이다.
 
 ## Mapstruct 공식 문서
 [1.4.2.Final version](https://mapstruct.org/documentation/1.4/reference/html/)
