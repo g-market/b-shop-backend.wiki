@@ -1,3 +1,62 @@
+# CI/CD 파이프라인 설계 및 구현
+- Gitlab-CI 로 테스트 자동화 환경을 구축
+- 테스트 이후 CI
+- CD 파이프라인 구축
+    - Spring boot 프로젝트 docker image로 배포
+    - docker image gitlab container registry에 업로드
+    - 서버 VM에서 해당 이미지 내려받고 실행
+
+# CI 파이프라인 구체화
+CI 파이프라인은 해당 과정에서 빌드, 테스트, 그리고 테스트커버리지에 대한 시각화작업(jacoco)를 수행한다. 현재 커버리지에 대한 명확한 정의를 내리지 않아 빌드과정에서 에러가 발생하기 때문에 커버리지에 대한 설정은 막아놓은 상태이다.
+- [ ] coverage를 5% 정도로 낮추고 실행했을 때 커버리지가 보이는지 확인필요
+해당 파이프라인은 테스트 컨테이너를 사용한 통합, 단위 테스트를 develop, main 브랜치로 Merge request가 발생할 때 수행이 된다.
+테스트 컨테이너를 사용하기 위해 DinD(docker in dockder) 환경을 구성했다. build과 test단계의 에러를 구분하기 위해 빌드를 테스트를 제외하고 수행하도록 설정했다. -> (`./gradlew build -x test`)
+다음은 gitlab-ci.yml 스크립트이다.
+```yaml
+build:
+  rules:
+    -  if : '$CI_MERGE_REQUEST_TARGET_BRANCH_NAME == "main" || $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == "develop"'
+  image: openjdk:17-alpine
+  stage: build
+  before_script:
+    - echo "$APPLICATION_YAML" > "src/main/resources/application.yml"
+  script:
+    - ./gradlew clean
+    - ./gradlew build -x test
+  artifacts:
+    paths:
+      - build/libs/*.jar
+    expire_in: 10 min
+
+test:
+  rules:
+    - if: '$CI_MERGE_REQUEST_TARGET_BRANCH_NAME == "main" || $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == "develop"'
+  variables:
+    GRADLE_OPTS: "-Dorg.gradle.daemon=false"
+    # Instruct Testcontainers to use the daemon of DinD.
+    DOCKER_HOST: "tcp://docker:2375"
+    # Improve performance with overlayfs.
+    DOCKER_DRIVER: overlay2
+    DOCKER_TLS_CERTDIR: ""
+
+  image: openjdk:17-alpine
+  stage: test
+  tags:
+    - gitlab-runner
+  services:
+    - name: docker:dind
+  script:
+    - ./gradlew test
+  coverage: '/    - Instruction Coverage: ([0-9.]+)%/'
+  artifacts:
+    paths:
+      - build/reports/jacoco/test/jacoco*.xml
+    reports:
+      junit: build/test-results/test/**/TEST-*.xml
+```
+
+---
+### 참고
 https://gitlab.com/gitlab-org/gitlab-runner/-/issues/3251
 
 https://cha-vi.tistory.com/entry/Docker-Docker-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%ACFastAPI-%EC%99%80-Gitlab-CICD%EB%A5%BC-%EA%B3%81%EB%93%A4%EC%9D%B8
