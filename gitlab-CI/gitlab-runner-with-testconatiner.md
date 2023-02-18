@@ -56,6 +56,10 @@ test:
     reports:
       junit: build/test-results/test/**/TEST-*.xml
 ```
+# CD
+배포를 위한 선행단계로 dockerfile로 이미지를 만들고 해당 이미지를 컨테이너 레지스트리로 업로드 하는 작업이 필요하다.
+현재 프로젝트 환경변수(application.yml)에 필요한 정보들이 외부에서 주입받도록 설정되어있어 환경변수를 어떻게 적용해야하는지에대한 고민이 필요하다.
+
 
 ---
 ### 참고
