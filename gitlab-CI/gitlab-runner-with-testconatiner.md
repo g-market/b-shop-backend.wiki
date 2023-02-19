@@ -60,6 +60,40 @@ test:
 배포를 위한 선행단계로 dockerfile로 이미지를 만들고 해당 이미지를 컨테이너 레지스트리로 업로드 하는 작업이 필요하다.
 현재 프로젝트 환경변수(application.yml)에 필요한 정보들이 외부에서 주입받도록 설정되어있어 환경변수를 어떻게 적용해야하는지에대한 고민이 필요하다.
 
+```shell
+docker run -d \
+  --name b-shop-test \
+  -p 8080:8080 \
+  -e ACCESS-EXPIRED-TIME=3600000 \
+  -e ACCESSTOKEN-URL=https://api.hiworks.com/open/auth/accesstoken \
+  -e ACTIVE-PROFILE=local \
+  -e CART-EXPIRED-TIME=86400000 \
+  -e CLIENT-ID=g9weeb6q1rsgirhtgcxsmyj4wt7ktcer6045c8d8d357e7.34276869.open.apps \
+  -e CLIENT-SECRET=9a1n7i7p1qz8ih2knpy3jgrpcbcedbyf \
+  -e DB-PASSWORD=1234 \
+  -e DB-URL=“jdbc:mysql://b-shop-database:3306/bshop_db” \
+  -e DB-USERNAME=root \
+  -e DDL-AUTO=create \
+  -e FETCH-SIZE=100 \
+  -e LOCAL-DOMAIN=http://b-shop.com \
+  -e LOG-LEVEL=debug \
+  -e USER-URL=https://api.hiworks.com/user/v2/me \
+  -e TOKEN-SECRET=localSecretKey123456789876543210 \
+  -e SERVER-PORT=8080 \
+  -e PROD-DOMAIN=https://b-shop.com \
+  -e PROD-URL=https://139.150.73.182 \
+  -e REDIS-HOST=172.22.0.2 \
+  -e REDIS-PORT=6379 \
+  -e REFRESH-EXPIRED-TIME=1209600000 \
+  -e MINIO-ENDPOINT=http://localhost:9000 \
+  -e MINIO_BUCKET=images \
+  -e MINIO_PASSWORD=minio1234 \
+  -e MINIO_USER=minio \
+  -e MINIO_NO_IMAGE_URL=http://localhost:9000/images/No_Image.jpg \
+  --network test_net \
+  test
+```
+
 
 ---
 ### 참고
