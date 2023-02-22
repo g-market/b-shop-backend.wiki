@@ -113,3 +113,5 @@ https://aidanbae.github.io/code/docker/dinddood/
 https://nearhome.tistory.com/141
 
 https://mns010.tistory.com/25
+
+https://filip5114.github.io/GitLab-CI-Pipeline-SSH/
