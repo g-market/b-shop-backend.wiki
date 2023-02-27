@@ -8,7 +8,8 @@
 - logback, log4j의 단점을 개선한 로깅 프레임워크
 - logback보다 탁월한 성능 및 다양한 appender 제공
 
-logback의 단점을 개선한 로깅 프레임워크라는 점을 고려하여 log4j2를 활용하기로 했다.
+logback으로도 충분히 파일 로깅을 할 수 있기에 logback을 사용하기로 한다.
+
 
 ## 환경 세팅
 
