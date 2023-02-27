@@ -94,5 +94,4 @@
 - [varchar와 text 타입](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/VARCHAR%EA%B3%BC-TEXT%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90%EA%B3%BC-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C-%EC%98%A4%ED%94%84)
 - [Docker 아키택처와 Dind, Dood](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Docker-%EC%95%84%ED%82%A4%ED%83%9D%EC%B2%98%EC%99%80-Dind,-Dood)
 - [Mapstruct 사용법](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/MapStruct-%EC%82%AC%EC%9A%A9%EB%B2%95)
-
--[To Jenna](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/To---Jenna)
+-[logback vs log4j2](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/logback-VS-log4j2)
