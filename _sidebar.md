@@ -76,7 +76,7 @@
   </div>
   </details>
 - <details>  
-  <summary>스프린트 6 [02-24 ~ 02-28]</summary>
+  <summary>스프린트 6 [02-27 ~ 03-03]</summary>
   <div markdown="1">
     - [23/02/28](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/23-02-28-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   </div>
