@@ -63,3 +63,6 @@
 - 서버 인프라 구성
 - `Exception handling` 방법 고민
 - `layered architecture` 조사
+
+## 숙제
+- [아이템 데이터 넣기](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%88%99%EC%A0%9C)
