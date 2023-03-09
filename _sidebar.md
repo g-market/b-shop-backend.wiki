@@ -96,8 +96,12 @@
   <div>
     - [7주차 발표](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/7%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C)
   </div>
+  <div>
+    - [23/03/09](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/2023-03-09-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  </div>
   </details>
 ---
+
 
 [🔉 **공유자료**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)
 
