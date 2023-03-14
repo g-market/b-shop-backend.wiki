@@ -69,11 +69,11 @@ expires(유효 일자)나 max-age(만료 기간) 옵션이 지정되어있지 �
 
 이 옵션을 설정하면 HTTPS로 통신하는 경우에만 쿠키가 전송됩니다.
 
-***secure*** 옵션이 없으면 기본 설정이 적용되어 ***http://site.com***에서 설정(생성)한 쿠키를 ***https://site.com***에서 읽을 수 있고, ***https://site.com***에서 설정(생성)한 쿠키도 ***http://site.com***에서 읽을 수 있습니다.
+***secure*** 옵션이 없으면 기본 설정이 적용되어 ***http://site.com*** 에서 설정(생성)한 쿠키를 ***https://site.com*** 에서 읽을 수 있고, ***https://site.com*** 에서 설정(생성)한 쿠키도 ***http://site.com*** 에서 읽을 수 있습니다.
 
 쿠키는 기본적으로 도메인만 확인하지 프로토콜을 따지진 않기 때문입니다.
 
-하지만 secure 옵션이 설정된 경우, ***https://site.com***에서 설정한 쿠키는 ***http://site.com***에서 접근할 수 없습니다. 쿠키에 민감한 내용이 저장되어 있어 암호화되지 않은 HTTP 연결을 통해 전달되는 걸 원치 않는다면 이 옵션을 사용하면 됩니다.
+하지만 secure 옵션이 설정된 경우, ***https://site.com*** 에서 설정한 쿠키는 ***http://site.com*** 에서 접근할 수 없습니다. 쿠키에 민감한 내용이 저장되어 있어 암호화되지 않은 HTTP 연결을 통해 전달되는 걸 원치 않는다면 이 옵션을 사용하면 됩니다.
 
 ### **samesite**
 
@@ -90,7 +90,7 @@ expires(유효 일자)나 max-age(만료 기간) 옵션이 지정되어있지 �
 
 폼이 ***bob.com***에서 은행 사이트로 바로 전송될 때 인증 쿠키도 함께 전송됩니다. ***bank.com***에 요청을 보낼 때마다 ***bank.com***에서 설정한 쿠키가 전송되기 때문입니다. 은행은 전송받은 쿠키를 읽어 (해커가 아닌) 계정 주인이 접속한 것이라 생각하고 해커에게 돈을 송금합니다.
 
-![img_1.png](img_1.png)
+![image](http://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/uploads/d1b33ae44fb03cf3f20b0850c2091a15/img_1.png)
 
 이런 공격을 크로스 사이트 요청 위조라고 부릅니다.
 
