@@ -123,3 +123,4 @@
 - [Mapstruct 사용법](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/MapStruct-%EC%82%AC%EC%9A%A9%EB%B2%95) 
 - [logback vs log4j2](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/logback-VS-log4j2)
 - [DDL](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/DDL)
+- [Coookie](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Cookie)
