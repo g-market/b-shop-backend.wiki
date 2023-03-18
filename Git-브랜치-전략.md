@@ -12,15 +12,14 @@
 ## Branching
 최신 `develop` 브랜치를 기준으로 브랜칭
 - `feature/{기능}`  ex : feature/기능명칭
-- `hotfix/{#issue}` ex : hotfix/#123
 
 **머지된 브랜치(끝난 브랜치)는 제거**    
-**소문자 유지!**
 
 ## Merge Request
 - `Squash Merge`를 기본으로 함
 - `develop` 브랜치에 merge
 - `Merge Request`시 `reviewer`를 지정해 리뷰 이후 merge
+- Thread가 다 Resolve 되어야지만 Merge
 
 ----
 **참고**   
