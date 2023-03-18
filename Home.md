@@ -16,7 +16,7 @@
 |프론트엔드 개발|2023-02-13|2023-03-03|
 |테스트 및 버그픽스|2023-03-06|2023-03-13|
 
-- <details>
+<details>
   <summary>계획_previous</summary>
   <div markdown="1">
 
