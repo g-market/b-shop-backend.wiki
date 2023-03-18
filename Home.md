@@ -2,7 +2,8 @@
 
 > 가비아 굿즈를 소개하면서 상품, 주문을 관리할 수 있는 API 서버를 제작한다
 
----
+<br/><br/>
+
 # 2. 프로젝트 일정
 
 [![2023-02-07.png](https://i.postimg.cc/zftFV1Wn/2023-02-07.png)](https://postimg.cc/d7Cyxp51)
@@ -37,6 +38,8 @@
   </div>
   </details>
 
+<br/><br/>
+
 # 3. 설계 문서
 
 - [요구사항 명세서](https://docs.google.com/spreadsheets/d/1D3msOqFlDn56cpEK7gpjG3vZ0YlrxhClL3Rwe2XgfOg/edit#gid=283869447)
@@ -45,6 +48,8 @@
 - [시스템 아키택처 설계](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%83%9D%EC%B2%98-%EC%84%A4%EA%B3%84)
 - [API documentation](https://documenter.getpostman.com/view/25518655/2s935isRVY#638ca835-f292-4360-afa2-a9d38a5ccd7f)
 - [화면 설계](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%ED%99%94%EB%A9%B4-Wireframe)
+
+<br/><br/>
 
 # 4. TODO  
 
@@ -61,6 +66,3 @@
 - 서버 인프라 구성
 - `Exception handling` 방법 고민
 - `layered architecture` 조사
-
-## 숙제
-- [아이템 데이터 넣기](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%88%99%EC%A0%9C)
