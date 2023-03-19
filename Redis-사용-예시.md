@@ -1,4 +1,4 @@
-# Redis의 정의
+# Redis 란?
 - Remote Dictionary Server
 - Storage: 데이터 저장소 (데이터 관점)
 - Database: 전동적인 DBMS의 역할을 수행 (영속성 관점)
@@ -20,6 +20,7 @@
 ---
 
 ## 휘발성 속성을 가진 Redis 활용하기
+
 
 ### External Heap(외부 메모리) 데이터 저장소의 역할
 
