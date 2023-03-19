@@ -29,6 +29,9 @@
 - Application이 장애가 나도 Redis의 데이터는 단기적으로 보존
 - Application이 여러 머신에서 돌아도 강튼 데이터를 접근 가능
 
+
+<br/><br/>
+
 ### 캐시
 
 애플리케이션과 DB의 중간에서 디스크의 접근을 줄이기 위해, 디비에 가기전에 먼저 Redis에 저장해놓고 이를 읽어가는 방식이다.
@@ -45,9 +48,38 @@ Redis가 제공하는 자료구조를 활용해 복잡한 로직을 쉽게 구�
 
 ## Redis의 영속성 확보(백업)
 
+- AOF 및 클러스터 구조를 통해서 영속성을 확보한다.
 
 
----
+### 설정 방법
+
+```
+// redis.conf
+appendonly yes
+appendfilename "appendonly.aof"
+appendfsync everysec 
+```
+
+```yaml
+services:
+  b-shop-redis:
+    container_name: b-shop-redis
+    image: redis:6.2.7
+    environment:
+      - TZ=Asia/Seoul
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+    ports:
+      - ${REDIS_PORT}:6379
+    volumes:
+      - ./redis/redis.conf:/usr/local/etc/redis/redis.conf
+    command: redis-server /usr/local/etc/redis/redis.conf --requirepass ${REDIS_PASSWORD}
+```
+
+
+> 매초 마다 실행했던 명령어를 뒤에 연달아 저장한다.
+
+
+
 <br />
 <br />
 
