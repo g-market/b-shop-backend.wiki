@@ -1,3 +1,7 @@
+# 최종 Version
+
+![erd_latest](http://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/uploads/7770af4a8b1c30a523a2bdd25aa8876e/image.png)
+
 # Version 0.7
 ![erd0.7](/uploads/12b332dbdfc1485d3aa6b5f40ce688cd/erd0.7.png)
 
