@@ -125,6 +125,7 @@
 - [Coookie](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Cookie)
 - [CORS](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/CORS)
 - [인덱스](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%9D%B8%EB%8D%B1%EC%8A%A4)
+- [JWT](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Json-Web-Token)
 - <details>  
   <summary>Redis</summary>
   <div markdown="1">
