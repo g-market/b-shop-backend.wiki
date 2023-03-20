@@ -21,7 +21,6 @@
 - [객체 및 메서드생성 규칙](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B0%9D%EC%B2%B4-%EB%B0%8F-%EB%A9%94%EC%84%9C%EB%93%9C%EC%83%9D%EC%84%B1-%EA%B7%9C%EC%B9%99) 
 - [Ground Rule](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Ground-Rule)
 - [Request Response 정리](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%98%88%EC%8B%9C)
-- [CI/CD](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/gitlab-CI/gitlab-runner-with-testconatiner)
 
 ---
 [🔧 **Setting**]()
@@ -29,7 +28,9 @@
 - [ssh key로 서버 접속](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/ssh-key%EB%A1%9C-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D)
 - [환경변수](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98)
 - [서버 인프라 구성](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Infra-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1)
+- [CI/CD](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/gitlab-CI/gitlab-runner-with-testconatiner)
 - [로깅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/logging)
+
 ---
 
 
