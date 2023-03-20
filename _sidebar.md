@@ -124,7 +124,7 @@
 - [logback vs log4j2](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/logback-VS-log4j2)
 - [Coookie](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Cookie)
 - [CORS](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/CORS)
-- [인덱스에 대한 고민](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%9D%B8%EB%8D%B1%EC%8A%A4%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC..)
+- [인덱스](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%9D%B8%EB%8D%B1%EC%8A%A4)
 - <details>  
   <summary>Redis</summary>
   <div markdown="1">
