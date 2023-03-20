@@ -48,6 +48,9 @@
   <summary>스프린트 2 [01-30 ~ 02-03]</summary>
   <div markdown="1">
     - [23/01/30](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/2023-01-30-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  </div>    
+  <div markdown="1">
+    - [23/01/31](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/23-01-31)
   </div>  
   <div markdown="1">
     - [2주차 발표](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C)
