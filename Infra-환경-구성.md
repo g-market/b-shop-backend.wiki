@@ -1,5 +1,6 @@
 # 서버 인프라 환경 구성
 
+## Reverse Proxy
 ```
 user nginx;
 worker_processes auto;
