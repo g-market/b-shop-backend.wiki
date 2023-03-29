@@ -22,10 +22,11 @@
   <summary>계획_02_07</summary>
   <div markdown="1">
 
+  ![image](https://user-images.githubusercontent.com/74996516/228397576-573a98bb-dd7b-4077-9ee5-e9682c73ce76.png)
   </div>
 
   <div markdown="1">
-![2023-02-07.png](https://i.postimg.cc/zftFV1Wn/2023-02-07.png)](https://postimg.cc/d7Cyxp51)
+  
 
 **프로젝트 완료 예상 : 2023-03-13**
 
