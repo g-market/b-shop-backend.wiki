@@ -7,7 +7,7 @@
 🏷️ **설계 문서**
 - [요구사항 명세서](https://docs.google.com/spreadsheets/d/1D3msOqFlDn56cpEK7gpjG3vZ0YlrxhClL3Rwe2XgfOg/edit#gid=660039038)
 - [ERD](https://github.com/g-market/b-shop-backend/wiki/ERD)
-- [시스템 아키텍처 설계](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%83%9D%EC%B2%98-%EC%84%A4%EA%B3%84)
+- [시스템 아키텍처 설계](https://github.com/g-market/b-shop-backend/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%83%9D%EC%B2%98-%EC%84%A4%EA%B3%84)
 - [API 명세서](https://documenter.getpostman.com/view/25518655/2s935isRVY#638ca835-f292-4360-afa2-a9d38a5ccd7f)
 
 ---
