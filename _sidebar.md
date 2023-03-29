@@ -12,7 +12,7 @@
 
 ---
 
-[📚 **팀 컨벤션**
+📚 **팀 컨벤션**
 - [Issue 작성 가이드](https://github.com/g-market/b-shop-backend/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [Merge Request 작성 가이드](https://github.com/g-market/b-shop-backend/wiki/Merge-Request-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [Git 브랜치 전략](https://github.com/g-market/b-shop-backend/wiki/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
@@ -23,7 +23,7 @@
 - [Request Response 규칙](https://github.com/g-market/b-shop-backend/wiki/Request-Response-%EA%B7%9C%EC%B9%99)
 
 ---
-[🔧 **Setting**]()
+🔧 **Setting**
 - [Gitlab CI/CD runner 세팅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/CI/CD-runner-%EC%84%B8%ED%8C%85%ED%95%98%EB%8A%94-%EB%B2%95)
 - [ssh key로 서버 접속](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/ssh-key%EB%A1%9C-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D)
 - [환경변수](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98)
