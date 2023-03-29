@@ -6,7 +6,7 @@
 
 # 2. 프로젝트 일정
 
-![image](/uploads/56cab7deb5decbc4885bd8640f3e44de/image.png)
+![image](https://user-images.githubusercontent.com/74996516/228397499-9dd1b16c-dfbd-4bd7-a7ed-8c6720921b0c.png)
 
 **프로젝트 완료 예상 : 2023-03-13**
 
