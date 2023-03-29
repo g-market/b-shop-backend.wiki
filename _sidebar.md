@@ -12,15 +12,15 @@
 
 ---
 
-[📚 **팀 컨벤션**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [Issue 작성 가이드](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
-- [Merge Request 작성 가이드](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/Merge-Request-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
-- [Git 브랜치 전략](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-- [Commit 컨벤션](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Commit-Convention)
-- [백엔드 코드 컨벤션](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [객체 및 메서드생성 규칙](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B0%9D%EC%B2%B4-%EB%B0%8F-%EB%A9%94%EC%84%9C%EB%93%9C%EC%83%9D%EC%84%B1-%EA%B7%9C%EC%B9%99) 
-- [Ground Rule](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Ground-Rule)
-- [Request Response 정리](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%98%88%EC%8B%9C)
+[📚 **팀 컨벤션**
+- [Issue 작성 가이드](https://github.com/g-market/b-shop-backend/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [Merge Request 작성 가이드](https://github.com/g-market/b-shop-backend/wiki/Merge-Request-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [Git 브랜치 전략](https://github.com/g-market/b-shop-backend/wiki/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [Commit 컨벤션](https://github.com/g-market/b-shop-backend/wiki/Commit-Convention)
+- [백엔드 코드 컨벤션](https://github.com/g-market/b-shop-backend/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [객체 및 메서드생성 규칙](https://github.com/g-market/b-shop-backend/wiki/%EA%B0%9D%EC%B2%B4-%EB%B0%8F-%EB%A9%94%EC%84%9C%EB%93%9C%EC%83%9D%EC%84%B1-%EA%B7%9C%EC%B9%99) 
+- [Ground Rule](https://github.com/g-market/b-shop-backend/wiki/Ground-Rule)
+- [Request Response 규칙](https://github.com/g-market/b-shop-backend/wiki/Request-Response-%EA%B7%9C%EC%B9%99)
 
 ---
 [🔧 **Setting**]()
