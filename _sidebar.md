@@ -62,7 +62,7 @@
 	<details>  
 	  <summary>스프린트 3 [02-06 ~ 02-10]</summary>
 	  <div markdown="1">
-		- [23/02/07](https://github.com/g-market/b-shop-backend/wiki/23/02/2023-02-07-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+		- [23/02/07](https://github.com/g-market/b-shop-backend/wiki/07-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 	  </div>
 	  <div markdown="1">
 		- [3주차 발표](https://github.com/g-market/b-shop-backend/wiki/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C)
