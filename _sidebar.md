@@ -104,7 +104,7 @@
         <details>  
 	  <summary>스프린트 7 [03-06 ~ 03-10]</summary>
 	  <div markdown="1">
-		- [23/03/07](https://github.com/g-market/b-shop-backend/wiki/23/03/07-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+		- [23/03/07](https://github.com/g-market/b-shop-backend/wiki/07-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 	  </div>
 	  <div>
 		- [7주차 발표](https://github.com/g-market/b-shop-backend/wiki/7%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C)
