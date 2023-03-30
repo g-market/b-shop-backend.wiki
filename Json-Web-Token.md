@@ -1,4 +1,4 @@
-![jwt](http://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/uploads/cb715ce51639e8a313e89fcc15d9811e/image.png)
+<img width="502" alt="image" src="https://user-images.githubusercontent.com/32899025/228705124-f31adb05-6c1d-43b3-94f0-2476d33fcafc.png">
 
 ## JWT 
 
