@@ -71,10 +71,10 @@
 	<details>  
 	  <summary>스프린트 4 [02-13 ~ 02-17]</summary>
 	  <div markdown="1">
-		- [23/02/13](https://github.com/g-market/b-shop-backend/wiki/23/02/23-02-13-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+		- [23/02/13](https://github.com/g-market/b-shop-backend/wiki/23-02-13-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 	  </div>
 	  <div markdown="1">
-		- [23/02/15](https://github.com/g-market/b-shop-backend/wiki/23/02/23-02-15-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+		- [23/02/15](https://github.com/g-market/b-shop-backend/wiki/23-02-15-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 	  </div>
 	  <div markdown="1">
 		- [23/02/16](https://github.com/g-market/b-shop-backend/wiki/23-02-16-%EB%A9%98%ED%86%A0%EB%A7%81-%EB%B0%9C%ED%91%9C)
