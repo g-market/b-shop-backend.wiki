@@ -95,7 +95,7 @@
 		- [23/02/28](https://github.com/g-market/b-shop-backend/wiki/23-02-28-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 	  </div>
 	  <div>
-		- [23/03/02](https://github.com/g-market/b-shop-backend/wiki/23/03/23-03-02-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+		- [23/03/02](https://github.com/g-market/b-shop-backend/wiki/23-03-02-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 	  </div>
 	  <div>
 		- [6주차 발표](https://github.com/g-market/b-shop-backend/wiki/6%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C)
