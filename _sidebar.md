@@ -34,14 +34,14 @@
 ---
 
 
-[✍ **스프린트 기록**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%EB%A1%9D)
+✍ **스프린트 기록**
 	<details>
 	  <summary>스프린트 1 [01-23 ~ 01-26]</summary>
 	  <div markdown="1">
-		- [23/01/19](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/2023-01-19-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+		- [23/01/19](https://github.com/g-market/b-shop-backend/wiki/2023-01-19-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 	  </div>
 	  <div markdown="1">
-		- [23/01/20](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/23/01/2023-01-20-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+		- [23/01/20](https://github.com/g-market/b-shop-backend/wiki/2023-01-20-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 	  </div>
 	</details>
 	<details>  
