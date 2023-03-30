@@ -90,7 +90,7 @@ expires(유효 일자)나 max-age(만료 기간) 옵션이 지정되어있지 �
 
 폼이 ***bob.com***에서 은행 사이트로 바로 전송될 때 인증 쿠키도 함께 전송됩니다. ***bank.com***에 요청을 보낼 때마다 ***bank.com***에서 설정한 쿠키가 전송되기 때문입니다. 은행은 전송받은 쿠키를 읽어 (해커가 아닌) 계정 주인이 접속한 것이라 생각하고 해커에게 돈을 송금합니다.
 
-![image](http://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/uploads/d1b33ae44fb03cf3f20b0850c2091a15/img_1.png)
+![img_1](https://user-images.githubusercontent.com/32899025/228704601-909a145b-7237-4934-9f90-0eadac72c30e.png)
 
 이런 공격을 크로스 사이트 요청 위조라고 부릅니다.
 
