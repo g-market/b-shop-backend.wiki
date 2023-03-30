@@ -14,7 +14,7 @@ Solution : Dind 컨테이너!
 ### Docker 아키택처
 
 - Docker in docker, Docker out of docker를 이해하기 위해서는 먼저 도커의 아키택처가 어떻게 구성되어있는지 이해해야한다.
-![image](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/uploads/1bf59c63cae18edfd660ca21a6ca877d/image.png)
+![image](https://user-images.githubusercontent.com/32899025/228704476-ef48bb08-41e9-4f8d-bfab-4ef09cda6002.png)
 
 - 도커는 `도커 데몬`이라는 서비스와, `도커 클라이언트`라는 서비스 간 rest api 통신으로 작동된다.
 - 우리가 터미널 shell로 입력하는 모든 명령어는 docker client를 통해 API 명령어 형태로 docker daemon으로 전달되어서 실행된다. (/var/run/docker.sock)
