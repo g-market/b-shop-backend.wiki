@@ -56,7 +56,7 @@
 		- [2주차 발표](https://github.com/g-market/b-shop-backend/wiki/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C)
 	  </div>
 	  <div markdown="1">
-		- [23/02/02](https://github.com/g-market/b-shop-backend/wiki/23/02/%ED%9A%8C%EC%9D%98-2023-02-02)
+		- [23/02/02](https://github.com/g-market/b-shop-backend/wiki/%ED%9A%8C%EC%9D%98-2023-02-02)
 	  </div>
 	</details>
 	<details>  
