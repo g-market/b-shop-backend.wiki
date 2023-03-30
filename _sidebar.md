@@ -25,7 +25,7 @@
 ---
 🔧 **Setting**
 - [Gitlab CI/CD runner 세팅](https://github.com/g-market/b-shop-backend/wiki/CD-runner-%EC%84%B8%ED%8C%85%ED%95%98%EB%8A%94-%EB%B2%95)
-- [ssh key로 서버 접속](hhttps://github.com/g-market/b-shop-backend/wiki/ssh-key%EB%A1%9C-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D)
+- [ssh key로 서버 접속](https://github.com/g-market/b-shop-backend/wiki/ssh-key%EB%A1%9C-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D)
 - [환경변수](https://github.com/g-market/b-shop-backend/wiki/%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98)
 - [서버 인프라 구성](https://github.com/g-market/b-shop-backend/wiki/%EC%84%9C%EB%B2%84-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%A1%B0-%EB%B0%8F-%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B0%9C%EC%84%A0)
 - [CI/CD](https://github.com/g-market/b-shop-backend/wiki/gitlab-runner-with-testconatiner)
@@ -116,18 +116,18 @@
 
 ---
 
-[🔉 **공유자료**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)
-- [Minio 개념과 이미지 서버로 사용하는 이유](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%5Bminio%5D-%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%84%9C%EB%B2%84-%EB%A7%8C%EB%93%A4%EA%B8%B0)
-- [varchar와 text 타입](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/VARCHAR%EA%B3%BC-TEXT%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90%EA%B3%BC-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C-%EC%98%A4%ED%94%84)
-- [Docker 아키택처와 Dind, Dood](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Docker-%EC%95%84%ED%82%A4%ED%83%9D%EC%B2%98%EC%99%80-Dind,-Dood)
-- [Mapstruct 사용법](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/MapStruct-%EC%82%AC%EC%9A%A9%EB%B2%95) 
-- [logback vs log4j2](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/logback-VS-log4j2)
-- [Coookie](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Cookie)
-- [CORS](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/CORS)
-- [인덱스](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%EC%9D%B8%EB%8D%B1%EC%8A%A4)
-- [JWT](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Json-Web-Token)
-- [Redis 개념](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-%EA%B0%9C%EB%85%90)
-- [Redis 사용 예시](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-%EC%82%AC%EC%9A%A9-%EC%98%88%EC%8B%9C)
-- [Redis Command 접속 및 사용](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-Command-%EC%A0%91%EC%86%8D-%EB%B0%8F-%EC%82%AC%EC%9A%A9)
-- [Redis Transactional 적용](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Redis-Transactional)
+[🔉 **공유자료**](https://github.com/g-market/b-shop-backend/wiki/%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)
+- [Minio 개념과 이미지 서버로 사용하는 이유](https://github.com/g-market/b-shop-backend/wiki/%5Bminio%5D-%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%84%9C%EB%B2%84-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+- [varchar와 text 타입](https://github.com/g-market/b-shop-backend/wiki/VARCHAR%EA%B3%BC-TEXT%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90%EA%B3%BC-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C-%EC%98%A4%ED%94%84)
+- [Docker 아키택처와 Dind, Dood](https://github.com/g-market/b-shop-backend/wiki/Docker-%EC%95%84%ED%82%A4%ED%83%9D%EC%B2%98%EC%99%80-Dind,-Dood)
+- [Mapstruct 사용법](https://github.com/g-market/b-shop-backend/wiki/MapStruct-%EC%82%AC%EC%9A%A9%EB%B2%95) 
+- [logback vs log4j2](https://github.com/g-market/b-shop-backend/wiki/logback-VS-log4j2)
+- [Coookie](https://github.com/g-market/b-shop-backend/wiki/Cookie)
+- [CORS](https://github.com/g-market/b-shop-backend/wiki/CORS)
+- [인덱스](https://github.com/g-market/b-shop-backend/wiki/%EC%9D%B8%EB%8D%B1%EC%8A%A4)
+- [JWT](https://github.com/g-market/b-shop-backend/wiki/Json-Web-Token)
+- [Redis 개념](https://github.com/g-market/b-shop-backend/wiki/Redis-%EA%B0%9C%EB%85%90)
+- [Redis 사용 예시](https://github.com/g-market/b-shop-backend/wiki/Redis-%EC%82%AC%EC%9A%A9-%EC%98%88%EC%8B%9C)
+- [Redis Command 접속 및 사용](https://github.com/g-market/b-shop-backend/wiki/Redis-Command-%EC%A0%91%EC%86%8D-%EB%B0%8F-%EC%82%AC%EC%9A%A9)
+- [Redis Transactional 적용](https://github.com/g-market/b-shop-backend/wiki/Redis-Transactional)
 
