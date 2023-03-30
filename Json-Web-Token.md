@@ -31,6 +31,8 @@ JWT는 헤더, 페이로드, sign(서명) 세 가지 정보를 base64로 인코
 
 ## 해결 방법: 서버 NO_SQL REDIS 에서 Refresh Token을 삭제
 
-![Refresh_Token_탈취](/uploads/4f363c3a72941c2b7011ddae454ac27d/Refresh_Token_탈취.mov)
+Refresh_Token_탈취  
+(https://user-images.githubusercontent.com/32899025/228708386-bef5f54c-1912-4dfa-9937-1c0801a56174.mp4)
+
 
 
