@@ -24,12 +24,12 @@
 
 ---
 🔧 **Setting**
-- [Gitlab CI/CD runner 세팅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/CI/CD-runner-%EC%84%B8%ED%8C%85%ED%95%98%EB%8A%94-%EB%B2%95)
-- [ssh key로 서버 접속](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/gabia_b_shop_backend/-/wikis/ssh-key%EB%A1%9C-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D)
-- [환경변수](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98)
-- [서버 인프라 구성](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/Infra-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1)
-- [CI/CD](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/gitlab-CI/gitlab-runner-with-testconatiner)
-- [로깅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/g-market/gabia_b_shop_backend/-/wikis/logging)
+- [Gitlab CI/CD runner 세팅](https://github.com/g-market/b-shop-backend/wiki/CD-runner-%EC%84%B8%ED%8C%85%ED%95%98%EB%8A%94-%EB%B2%95)
+- [ssh key로 서버 접속](hhttps://github.com/g-market/b-shop-backend/wiki/ssh-key%EB%A1%9C-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D)
+- [환경변수](https://github.com/g-market/b-shop-backend/wiki/%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98)
+- [서버 인프라 구성](https://github.com/g-market/b-shop-backend/wiki/%EC%84%9C%EB%B2%84-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%A1%B0-%EB%B0%8F-%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B0%9C%EC%84%A0)
+- [CI/CD](https://github.com/g-market/b-shop-backend/wiki/gitlab-runner-with-testconatiner)
+- [로깅](https://github.com/g-market/b-shop-backend/wiki/loggingg)
 
 ---
 
