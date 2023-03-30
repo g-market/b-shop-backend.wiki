@@ -27,7 +27,7 @@ Solution : Dind 컨테이너!
 ps aux | grep dockerd
 ```
 
-![image](/uploads/d86efae427c561723495f82fa458dce0/image.png)
+![image](https://user-images.githubusercontent.com/32899025/228702509-61685276-e045-4165-93d8-0db1fcfa16d6.png)
 
 도커 데몬이 백그라운드 프로세스로 돌고있는 것을 확인할 수 있다.
 
@@ -45,7 +45,7 @@ dockerd -H unix:///var/run/docker.sock -H tcp://0.0.0.0:2375
 which docker
 ```
 
-![image](/uploads/a80f58ba2c77e67a780eb41ac34e3f04/image.png)
+![image](https://user-images.githubusercontent.com/32899025/228702575-2a43db22-7582-4fdc-a22b-207352750a72.png)
 
 `도커 클라이언트`는 일반적으로 다음 단계를 통해 클라이언트와 통신한다.
 
@@ -61,7 +61,7 @@ which docker
 - 도커 Host 머신위에 자신과 동일한(sibling) 관계의 Docker container 생성
 - 아래 그림에서 container2, container3는 container1에 종속되지 않고 Host 머신에 종속
 
-![image](/uploads/35b71d13d358b9a9baa0a446be891e8d/image.png)
+![image](https://user-images.githubusercontent.com/32899025/228702621-dcb68cb3-c494-45c5-880f-ce15dbd988cf.png)
 
 - 이는 도커 호스트와 container1의 데몬이 소켓형태로 통신할 수 있기때문
 - DooD형태로 container1에서 다른 컨테이너를 생성하기 위해서는 다음과 같이 `/var/run/docker.sock` 을 볼륨으로 마운트 해줘야한다.
@@ -75,7 +75,7 @@ docker run -v /var/run/docker.sock:/var/run/docker.sock ...
 - `Container1`(dind 컨테이너)위에 `container4`, `container5` 가 생성된다.
 - `Dind` 컨테이너가 독립적인 `docker daemon` 프로세스를 실행하고 있음
 
-![image](/uploads/891558012684b419e719a844a3ef0711/image.png)
+![image](https://user-images.githubusercontent.com/32899025/228702785-eb350381-b0e8-400a-beff-8b8b5b0fe3e2.png)
 
 `Dind`를 사용하기 위한 이미지, 옵션 설정이 필요
 
